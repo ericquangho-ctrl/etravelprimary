@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>eTravelPrimary</title>
+    <link>https://ericquangho-ctrl.github.io/etravelprimary/</link>
+    <description>Practical travel planning guides from QMJ Dynamics LLC.</description>
+    <item>
+      <title>Lisbon on Foot: How to Plan a First Visit</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/lisbon-on-foot/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/lisbon-on-foot/</guid>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A practical framework for a first Lisbon trip: neighborhoods, hills, the airport metro, day trips, and a four-day pace you can edit.</description>
+    </item>
+    <item>
+      <title>How to Book a Hotel Without Surprise Fees</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/book-hotels-without-surprise-fees/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/book-hotels-without-surprise-fees/</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
+      <description>How to compare a hotel stay by total price, cancellation rules, neighborhood, and the fees that do not appear in the nightly rate.</description>
+    </item>
+    <item>
+      <title>A Calmer Way to Search for Cheap Flights</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/search-for-cheap-flights/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/search-for-cheap-flights/</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to search for a fare you can actually fly: dates, bags, connections, fare rules, and the myths that waste an evening.</description>
+    </item>
+    <item>
+      <title>How to Plan Tours Without Overbooking the Day</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/plan-tours-without-overbooking/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/plan-tours-without-overbooking/</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to choose what to reserve on a trip, what to leave open, and how to read a tour listing before it takes the day.</description>
+    </item>
+    <item>
+      <title>A Carry-On Packing List for Real Trips</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/carry-on-packing-list/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/carry-on-packing-list/</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A method for packing a carry-on from the airline's rules, the laundry gap, and the climate, plus a list you can edit.</description>
+    </item>
+    <item>
+      <title>How to Build a Travel Budget You Can Follow</title>
+      <link>https://ericquangho-ctrl.github.io/etravelprimary/guides/build-a-travel-budget/</link>
+      <guid>https://ericquangho-ctrl.github.io/etravelprimary/guides/build-a-travel-budget/</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to price a trip from live fares, room totals, and menus, then track the few categories that can still change.</description>
+    </item>
+  </channel>
+</rss>

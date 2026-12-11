@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ericquangho-ctrl.github.io/etravelprimary/sitemap.xml
